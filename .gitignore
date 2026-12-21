@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+**/node_modules/
+frontend/dist/
+.env
+docs/skills.md
+.github/copilot-instructions.md
+*.user
+*.suo
+.DS_Store

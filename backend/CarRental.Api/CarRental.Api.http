@@ -1,0 +1,30 @@
+@CarRental.Api_HostAddress = http://localhost:5117
+
+### Get the active sample fleet
+GET {{CarRental.Api_HostAddress}}/api/vehicles
+Accept: application/json
+
+###
+
+### Search sample availability for a rental period
+GET {{CarRental.Api_HostAddress}}/api/vehicles?pickupDate=2030-01-15&returnDate=2030-01-18
+Accept: application/json
+
+###
+
+### Both dates are required when searching availability (expected 400)
+GET {{CarRental.Api_HostAddress}}/api/vehicles?pickupDate=2030-01-15
+Accept: application/json
+
+###
+
+### Return date must be later than pickup date (expected 400)
+GET {{CarRental.Api_HostAddress}}/api/vehicles?pickupDate=2030-01-18&returnDate=2030-01-15
+Accept: application/json
+
+###
+
+GET {{CarRental.Api_HostAddress}}/api/health
+Accept: application/json
+
+###
